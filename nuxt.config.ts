@@ -7,7 +7,8 @@ export default defineNuxtConfig({
         '@pinia/nuxt',
         '@pinia-plugin-persistedstate/nuxt',
         '@nuxtjs/tailwindcss',
-        '@nuxtjs/supabase'
+        '@nuxtjs/supabase',
+        '@vercel/speed-insights/nuxt'
     ],
     runtimeConfig: {
         public: {
